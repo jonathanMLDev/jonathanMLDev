@@ -5,7 +5,7 @@ Senior Machine Learning Engineer — Generative AI, Reinforcement Learning, and 
 Open to collaborating on impactful AI systems
 
 ### About
-Senior ML Engineer with 10+ years building end-to-end AI systems—from research to reliable, production-grade services. Experienced across the full ML lifecycle: generative modeling, RL for control, scalable backends, and MLOps that shorten time-to-value. Deep expertise in advanced RAG (graph RAG, hierarchical RAG, multi-hop retrieval) for production LLM systems.
+Senior ML Engineer with 8+ years building end-to-end AI systems—from research to reliable, production-grade services. Experienced across the full ML lifecycle: generative modeling, RL for control, scalable backends, and MLOps that shorten time-to-value. Deep expertise in advanced RAG (graph RAG, hierarchical RAG, multi-hop retrieval) for production LLM systems.
 
 ### Highlights
 - Medical Imaging Anomaly Detection: 92% top‑1 accuracy; integrated with hospital APIs for real-time clinical alerts.
@@ -23,8 +23,8 @@ Senior ML Engineer with 10+ years building end-to-end AI systems—from research
 - LLM agents with custom toolchains for multi-step reasoning
 
 ### Links
-- LinkedIn: add your public URL  
-- GitHub: add your profile URL
+- jonathanm910923m@gmail.com
+
 
 
 
